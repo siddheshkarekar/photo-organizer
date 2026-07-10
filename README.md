@@ -14,6 +14,7 @@ A simple, offline desktop app for Windows/Mac/Linux that organizes your photos a
 ## Supported Formats
 
 **Images:** jpg, jpeg, png, gif, bmp, tiff, webp
+
 **Videos:** mp4, mov, avi, mkv, wmv, flv, webm, m4v, 3gp, mts, m2ts, vob, ogv, ts, asf
 
 ## Requirements
@@ -21,7 +22,7 @@ A simple, offline desktop app for Windows/Mac/Linux that organizes your photos a
 * Python 3.10 or newer
 * [Pillow](https://pypi.org/project/Pillow/) (for reading image EXIF data)
 
-Tkinter (the GUI toolkit) is bundled with Python on Windows and macOS, so no separate install is needed there. On Linux it's often a separate package — if you get a "No module named 'tkinter'" error, install it with sudo apt-get install python3-tk (Debian/Ubuntu) or the equivalent for your distro
+Tkinter (the GUI toolkit) is bundled with Python on Windows and macOS, so no separate install is needed there. On Linux it's often a separate package — if you get a "No module named 'tkinter'" error, install it with sudo apt-get install python3-tk (Debian/Ubuntu) or the equivalent for your distro.
 
 ## Installation
 
