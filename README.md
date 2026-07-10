@@ -2,7 +2,7 @@
 
 A simple, offline desktop app for Windows/Mac/Linux that organizes your photos and videos into date-based folders. Built with Python and Tkinter — everything runs locally, no internet or cloud upload required.
 
-![Photo Organizer screenshot](APP UI.png)
+![Photo Organizer screenshot](APPUI.png)
 
 ## Features
 
