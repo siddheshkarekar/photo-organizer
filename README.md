@@ -2,6 +2,8 @@
 
 A simple, offline desktop app for Windows/Mac/Linux that organizes your photos and videos into date-based folders. Built with Python and Tkinter — everything runs locally, no internet or cloud upload required.
 
+![Photo Organizer screenshot](APP UI.png)
+
 ## Features
 
 * **Date-based organization** — Sorts media into folders named `YYYYMMDD` (e.g. `20240115`) based on EXIF capture date, falling back to the file's modification date.
